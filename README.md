@@ -1,5 +1,10 @@
 # https-github.com-lcy362-agnes-video-generator-skills
 
-## Repositório de vídeos gratuitos anexado
+## Repositórios de vídeos gratuitos anexados
 
 - [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator) — gerador de vídeos com IA gratuito e de código aberto, para hospedar por conta própria. Transforma texto ou imagem em clipes de 4 a 12 segundos em 720p e histórias com vários planos, com narração TTS gratuita e legendas. Sem assinatura, sem marca d'água e sem precisar de GPU.
+- [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) — estúdio gratuito e de código aberto de imagem e vídeo com mais de 800 modelos (Flux, Kling, Sora, Veo). Os modelos por trás geralmente pedem chave de API dos serviços.
+- [itsPremkumar/Automated-Video-Generator](https://github.com/itsPremkumar/Automated-Video-Generator) — pipeline autônomo de texto para vídeo com narração TTS gratuita, edição automática e legendas.
+- [lcy362/free-short-video-studio](https://github.com/lcy362/free-short-video-studio) — gerador gratuito de vídeos curtos que roda no navegador, sem instalar e sem GPU; divide a ideia em cenas e gera cada uma.
+- [AbdullahNaveed/ai-shorts-generator](https://github.com/AbdullahNaveed/ai-shorts-generator) — gerador aberto de vídeos curtos com legendas para Shorts, TikTok e Reels.
+- [melayyoub/openvideo-studio](https://github.com/melayyoub/openvideo-studio) — gerador de vídeo gratuito usando Wan + ComfyUI (pede placa de vídeo forte).
