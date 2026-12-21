@@ -8,3 +8,7 @@
 - [lcy362/free-short-video-studio](https://github.com/lcy362/free-short-video-studio) — gerador gratuito de vídeos curtos que roda no navegador, sem instalar e sem GPU; divide a ideia em cenas e gera cada uma.
 - [AbdullahNaveed/ai-shorts-generator](https://github.com/AbdullahNaveed/ai-shorts-generator) — gerador aberto de vídeos curtos com legendas para Shorts, TikTok e Reels.
 - [melayyoub/openvideo-studio](https://github.com/melayyoub/openvideo-studio) — gerador de vídeo gratuito usando Wan + ComfyUI (pede placa de vídeo forte).
+
+## Outros repositórios anexados
+
+- [anthropics/claude-code](https://github.com/anthropics/claude-code) — Claude Code, ferramenta oficial da Anthropic: agente de programação com IA que roda no terminal, entende o código do projeto e ajuda a programar por comandos em linguagem natural.
