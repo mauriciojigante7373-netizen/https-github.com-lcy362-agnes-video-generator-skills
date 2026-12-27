@@ -9,6 +9,7 @@
 - [AbdullahNaveed/ai-shorts-generator](https://github.com/AbdullahNaveed/ai-shorts-generator) — gerador aberto de vídeos curtos com legendas para Shorts, TikTok e Reels.
 - [melayyoub/openvideo-studio](https://github.com/melayyoub/openvideo-studio) — gerador de vídeo gratuito usando Wan + ComfyUI (pede placa de vídeo forte).
 - [Lightricks/LTX-2](https://github.com/Lightricks/LTX-2) — LTX-2, gerador de vídeo de código aberto da Lightricks (texto e imagem para vídeo, com áudio). Rodar por conta própria pede placa de vídeo forte; também aparece em sites gratuitos de terceiros.
+- [wide-trace/open-higgsfield](https://github.com/wide-trace/open-higgsfield) — Open Higgsfield, estúdio de código aberto de geração de imagem e vídeo, com uma barra de prompt, configurações de cada modelo e galeria dos resultados. Os modelos por trás podem pedir chave de API ou GPU própria.
 
 ## Outros repositórios anexados
 
