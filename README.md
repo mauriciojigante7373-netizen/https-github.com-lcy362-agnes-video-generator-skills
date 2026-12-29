@@ -13,6 +13,7 @@
 - [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) — 99 estilos de filme em código para Claude Code; o agente escreve animação em Canvas/WebGL/Remotion. Não é modelo de vídeo; exige Claude Code com modelo forte e muitos tokens.
 - [openfilm/openfilm](https://github.com/openfilm/openfilm) — agente de vídeo open source (MIT) que transforma agente de código em agente de vídeo, com editores para ajustar. Software grátis; custo depende do agente/assinaturas.
 - [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — edição de vídeo local via FFmpeg para agentes de IA: cortar, legendas, vertical, juntar clipes. MIT, sem conta, sem API, sem GPU.
+- [yakupbulbul/scenarix](https://github.com/yakupbulbul/scenarix) — estúdio de séries dramáticas com IA: gera roteiros, imagens, narrações, legendas e música de fundo, exportando como vídeo vertical.
 
 ## Outros repositórios anexados
 
