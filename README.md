@@ -14,6 +14,7 @@
 - [openfilm/openfilm](https://github.com/openfilm/openfilm) — agente de vídeo open source (MIT) que transforma agente de código em agente de vídeo, com editores para ajustar. Software grátis; custo depende do agente/assinaturas.
 - [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) — edição de vídeo local via FFmpeg para agentes de IA: cortar, legendas, vertical, juntar clipes. MIT, sem conta, sem API, sem GPU.
 - [yakupbulbul/scenarix](https://github.com/yakupbulbul/scenarix) — estúdio de séries dramáticas com IA: gera roteiros, imagens, narrações, legendas e música de fundo, exportando como vídeo vertical.
+- [teen-boop/AiProductionPipeline](https://github.com/teen-boop/AiProductionPipeline) – skills do Claude Code para cinema com IA: roteiro, referências, lista de planos, quadros cinematográficos e prompts de vídeo. MIT.
 
 ## Outros repositórios anexados
 
