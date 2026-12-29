@@ -3,7 +3,7 @@
 ## Repositórios de vídeos gratuitos anexados
 
 - [lcy362/agnes-video-generator](https://github.com/lcy362/agnes-video-generator) — gerador de vídeos com IA gratuito e de código aberto, para hospedar por conta própria. Transforma texto ou imagem em clipes de 4 a 12 segundos em 720p e histórias com vários planos, com narração TTS gratuita e legendas. Sem assinatura, sem marca d'água e sem precisar de GPU.
-- [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) — estúdio gratuito e de código aberto de imagem e vídeo com mais de 800 modelos (Flux, Kling, Sora, Veo). Os modelos por trás geralmente pedem chave de API dos serviços.
+- [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) — estúdio de imagem e vídeo de código aberto (licença MIT) para usar como gerador de imagens: no app desktop, gera imagens localmente e de graça com sd.cpp (SD 1.5, SDXL e Z-Image), sem conta nem chave de API, em CPU ou GPU (Metal/CUDA/Vulkan/ROCm). Os modelos em nuvem (Flux, Kling, Sora, Veo). Os modelos por trás geralmente pedem chave de API dos serviços.
 - [itsPremkumar/Automated-Video-Generator](https://github.com/itsPremkumar/Automated-Video-Generator) — pipeline autônomo de texto para vídeo com narração TTS gratuita, edição automática e legendas.
 - [lcy362/free-short-video-studio](https://github.com/lcy362/free-short-video-studio) — gerador gratuito de vídeos curtos que roda no navegador, sem instalar e sem GPU; divide a ideia em cenas e gera cada uma.
 - [AbdullahNaveed/ai-shorts-generator](https://github.com/AbdullahNaveed/ai-shorts-generator) — gerador aberto de vídeos curtos com legendas para Shorts, TikTok e Reels.
